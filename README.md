@@ -2,7 +2,7 @@
 
 Phần mềm điều khiển máy tính từ xa hai chiều cho Windows và Linux (Zorin OS).
 
-## Tải phiên bản v1.5.8
+## Tải phiên bản v1.6.0
 
 - **[Tải cho Windows (.exe)]https://github.com/sddy2512/relink/releases/download/v1.5.8/ReLink_1.6.0_x64-setup.exe )**
 - **[Tải cho Zorin OS / Ubuntu (https://github.com/sddy2512/relink/releases/download/v1.5.8/ReLink_1.6.0_amd64.deb)**
